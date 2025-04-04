@@ -11,6 +11,7 @@
 - Model pruning 
 - Take best models and make ensembles
    - Use models with different hyperparameters, different preprocess flags, and different architectures. The more independent they are from each other, the better the ensembles will be
+   - Try different voting schemes
   
 
 #### Towards end:
