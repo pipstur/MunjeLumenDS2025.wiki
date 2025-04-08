@@ -48,4 +48,5 @@ Key considerations include:
 - Build inference script according to competition requirements
 - Separate requirements.txt for training and inference
 - Separate readme for model training and inference, see that documentation is aligned with use case completely
+- Dockerize container, so it will work on any system
 - Make readmes pretty and nice 🌈🌈🌈
