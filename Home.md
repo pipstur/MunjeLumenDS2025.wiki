@@ -41,10 +41,28 @@ Key considerations include:
 - Model quantization
 - Model pruning 
 - Take best models and make ensembles
-   - Use models with different hyperparameters, different preprocess flags, and different architectures. The more independent they are from each other, the better the ensembles will be
-   - Try different voting schemes
+- Use models with different hyperparameters, different preprocess flags, and different architectures. The more independent they are from each other, the better the ensembles will be
+- Try different voting schemes
+
+#### 2.3. Model training runs
+- SqueezeNet1_1:
+   1. Frozen, no preprocess
+   2. Fine tuned, no preprocess
+   3. Frozen, clahe pad
+   4. Fine tuned, clahe pad
+- MobileNetV3:
+   1. Frozen, no preprocess
+   2. Fine tuned, no preprocess
+   3. Frozen, clahe pad
+   4. Fine tuned, clahe pad
+- ShuffleNetV2:
+   1. Frozen, no preprocess
+   2. Fine tuned, no preprocess
+   3. Frozen, clahe pad
+   4. Fine tuned, clahe pad
+- Optional, hair removal if tuned
   
-#### 2.3. Towards the end
+#### 2.4. Towards the end
 - Build inference script according to competition requirements
 - Separate requirements.txt for training and inference
 - Separate readme for model training and inference, see that documentation is aligned with use case completely
