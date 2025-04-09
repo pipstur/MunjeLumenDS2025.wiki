@@ -32,9 +32,9 @@ Key considerations include:
 
 ### 2. Ideas
 #### 2.1. Add to preprocessing:
-- Scaling with padding (bcs scaling can change lesion symmetry)
+- ~Scaling with padding (bcs scaling can change lesion symmetry)~ (_DONE_)
+- ~Lighting normalization (CLAHE, histrogram equalization)~ (_DONE_)
 - Segmentation of lesion
-- Lighting normalization (CLAHE, histrogram equalization)
 - Artificial skin tone darkening/color normalization
 
 #### 2.2. Classification and model optimizations
