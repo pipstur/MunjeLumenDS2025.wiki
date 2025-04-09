@@ -12,15 +12,15 @@ Key considerations include:
 #### 1.2. Code Quality
 This category assesses the quality of the submitted code, emphasizing: 
 - Readability and organization. *(Documentation of methods, functions, scripts and so on, in the README and in the python files. We have to tidy up the README, so it reflects relevant things about the current state of the repo)*
-- Adherence to software engineering best practices, including modularity and maintainability. *(DONE)*
+- ~Adherence to software engineering best practices, including modularity and maintainability.~ *(DONE)*
 - Quality and clarity of documentation, enabling easy understanding of the workflow. *(DONE, but documentation update)*
 - Reproducibility of results through the provided scripts and instructions. *(DONE, but documentation update)*
-- Computational efficiency and resource management. *(DONE)*
+- ~Computational efficiency and resource management.~ *(DONE)*
 
 #### 1.3. Model Performance
 This category evaluates the overall performance of the model, focusing on:
 - Accuracy, precision, recall, and other relevant metrics on the validation and test datasets. *(The result metrics will be highlighted in a separate PDF, we could even write a paper)*
-- Stability of results with respect to random seeds and input variations. *(DONE)*
+- ~Stability of results with respect to random seeds and input variations. *(DONE)*~
 - Consistency and reliability of predictions across different scenarios. *(DONE? I don't know what different scenarios mean.)*
 
 #### 1.4. Model Fairness
