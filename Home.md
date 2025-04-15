@@ -48,8 +48,8 @@ Key considerations include:
 
   
 #### 2.2. Towards the end
-- Build inference script according to competition requirements *(IMPORTANT)*
-- Separate requirements.txt for training and inference
+- ~Build inference script according to competition requirements~ (_DONE_)
+- ~Separate requirements.txt for training and inference~ (_DONE_)
 - Separate readme for model training and inference, see that documentation is aligned with use case completely
 - Make the project into a docker container, so it works on any system the same way
 - Make readmes pretty and nice 🌈🌈🌈
