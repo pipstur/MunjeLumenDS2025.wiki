@@ -36,15 +36,16 @@ Key considerations include:
 #### 2.1. Add to preprocessing:
 - ~Scaling with padding (bcs scaling can change lesion symmetry)~ (_DONE_)
 - ~Lighting normalization (CLAHE, histrogram equalization)~ (_DONE_)
-- Segmentation of lesion
+- ~Segmentation of lesion~ (_DONE_)
 - Artificial skin tone darkening/color normalization
 
 #### 2.2. Classification and model optimizations
 - Model quantization
 - Model pruning 
-- Take best models and make ensembles
-- Use models with different hyperparameters, different preprocess flags, and different architectures. The more independent they are from each other, the better the ensembles will be
-- Try different voting schemes
+- ~Take best models and make ensembles~ (_DONE_)
+- ~Use models with different hyperparameters, different preprocess flags, and different architectures. The more independent they are from each other, the better the ensembles will be~ (_DONE_)
+- ~Try different voting schemes~ (_DONE_)
+- Try architecture that takes into account bias, namely [LNTL and TABE](https://github.com/pbevan1/Detecting-Melanoma-Fairly)
 
   
 #### 2.2. Towards the end
