@@ -1,5 +1,5 @@
 # Roadmap/todo
-- [Technical Documentation](https://docs.google.com/document/d/1suN1O_YZEEPqP0qrvLed6Kt5wLBFtF58415pvK0gBVw/edit?usp=sharing)
+- [Technical Documentation](https://docs.google.com/document/d/166Jl1IRoIMQ11t7u0PaEYuhzBrVuY-zQKL0GurvIeDg/edit?usp=sharing)
 - [Scientific Project Documentation](https://www.overleaf.com/project/6800e416c970ccfbdb7ef56f)
 - [Melanoma Research Notes Google Doc](https://docs.google.com/document/d/1_mQQjcutrXkw18UKucWWEUUEAg2Rw28msqj-p5odbdc/edit?tab=t.68hk453z6a22)
 - [Trello Kanban Board](https://trello.com/b/39Ipnzj6/melanoma-lumends2025)
