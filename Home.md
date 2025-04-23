@@ -15,17 +15,17 @@ Key considerations include:
 
 #### 1.2. Code Quality
 This category assesses the quality of the submitted code, emphasizing: 
-- Readability and organization. *(Documentation of methods, functions, scripts and so on, in the README and in the python files. We have to tidy up the README, so it reflects relevant things about the current state of the repo)*
+- Readability and organization. *(DONE, for the most part)*
 - ~Adherence to software engineering best practices, including modularity and maintainability.~ *(DONE)*
 - Quality and clarity of documentation, enabling easy understanding of the workflow. *(DONE, but documentation update)*
-- Reproducibility of results through the provided scripts and instructions. *(DONE, but documentation update)*
+- ~Reproducibility of results through the provided scripts and instructions. *(DONE)*~
 - ~Computational efficiency and resource management.~ *(DONE)*
 
 #### 1.3. Model Performance
 This category evaluates the overall performance of the model, focusing on:
 - Accuracy, precision, recall, and other relevant metrics on the validation and test datasets. *(The result metrics will be highlighted in a separate PDF, we could even write a paper)*
 - ~Stability of results with respect to random seeds and input variations. *(DONE)*~
-- Consistency and reliability of predictions across different scenarios. *(DONE? I don't know what different scenarios mean.)*
+- ~Consistency and reliability of predictions across different scenarios. *(DONE?)*~
 
 #### 1.4. Model Fairness
 This category assesses the fairness of the model, ensuring equitable performance across different demographic groups. 
@@ -53,6 +53,6 @@ Key considerations include:
 #### 2.2. Towards the end
 - ~Build inference script according to competition requirements~ (_DONE_)
 - ~Separate requirements.txt for training and inference~ (_DONE_)
-- Separate readme for model training and inference, see that documentation is aligned with use case completely
-- Make the project into a docker container, so it works on any system the same way
+- ~Separate readme for model training and inference, see that documentation is aligned with use case completely~
+- ~Make the project into a docker container, so it works on any system the same way~
 - Make readmes pretty and nice 🌈🌈🌈
