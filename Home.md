@@ -15,11 +15,11 @@ Key considerations include:
 
 #### 1.2. Code Quality
 This category assesses the quality of the submitted code, emphasizing: 
-- Readability and organization. *(DONE, for the most part)*
+- ~Readability and organization.~ *(DONE)*
 - ~Adherence to software engineering best practices, including modularity and maintainability.~ *(DONE)*
 - Quality and clarity of documentation, enabling easy understanding of the workflow. *(DONE, but documentation update)*
-- ~Reproducibility of results through the provided scripts and instructions. *(DONE)*~
-- ~Computational efficiency and resource management.~ *(DONE)*
+- ~Reproducibility of results through the provided scripts and instructions.~ *(DONE)*
+- ~Computational efficiency and resource management. *(DONE)*
 
 #### 1.3. Model Performance
 This category evaluates the overall performance of the model, focusing on:
