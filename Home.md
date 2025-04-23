@@ -9,7 +9,7 @@
 This category evaluates the quality and reliability of the methodology used in the solution. We will have to write a report in a PDF for this, referencing and justifying relevant parts of our approach.
 Key considerations include:
 - Alignment with medical practice and prior research. *(Compile in the PDF, where we reference medical papers and such that we researched)*
-- Adherence to best practices in data science and statistics to avoid common pitfalls such as overfitting or improper validation. *(DONE, probably)* 
+- ~Adherence to best practices in data science and statistics to avoid common pitfalls such as overfitting or improper validation. *(DONE)*~ 
 - Robustness of exploratory data analysis (EDA), preprocessing techniques, and feature engineering. *(We could explore the dataset more, in terms of distributions of skin color in the training set, document preprocessing techniques that we're using)*
 - Clarity and justification of assumptions, intuition, and methods used to develop the solution. *(This seems to be about explaining why we did all of the things highlighted in this section)*
 
