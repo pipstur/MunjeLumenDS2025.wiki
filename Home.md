@@ -19,7 +19,7 @@ This category assesses the quality of the submitted code, emphasizing:
 - ~Adherence to software engineering best practices, including modularity and maintainability.~ *(DONE)*
 - Quality and clarity of documentation, enabling easy understanding of the workflow. *(DONE, but documentation update)*
 - ~Reproducibility of results through the provided scripts and instructions.~ *(DONE)*
-- ~Computational efficiency and resource management. *(DONE)*
+- ~Computational efficiency and resource management.~ *(DONE)*
 
 #### 1.3. Model Performance
 This category evaluates the overall performance of the model, focusing on:
@@ -30,8 +30,8 @@ This category evaluates the overall performance of the model, focusing on:
 #### 1.4. Model Fairness
 This category assesses the fairness of the model, ensuring equitable performance across different demographic groups. 
 Key considerations include:
-- Evaluation of specific Al fairness metrics using skin color as a Analysis of result discrepancies with respect to skin color. *(TO DO)*
-- The emphasis is on ensuring the model does not exhibit biases and maintains high reliability for all subsets of the population. *(TO DO)*
+- ~Evaluation of specific Al fairness metrics using skin color as a Analysis of result discrepancies with respect to skin color.~ *(DONE)*
+- ~The emphasis is on ensuring the model does not exhibit biases and maintains high reliability for all subsets of the population.~ *(DONE, but the model is unfair)*
 
 
 ### 2. Ideas
