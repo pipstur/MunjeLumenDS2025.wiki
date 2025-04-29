@@ -1,0 +1,10 @@
+# Wiki
+- [Repository Documentation](https://github.com/pipstur/MunjeLumenDS2025/tree/main/readme)
+- [Technical Documentation](https://drive.google.com/file/d/1THLygxY3pfcgHndu_nCEfe004DED1pjN/view?usp=drive_link)
+- [Methodology Documentation](https://drive.google.com/file/d/1P-2doVE-VJ5VJq5jeQesT0AZEh7pHxWD/view?usp=drive_link)
+- [EDA Report](https://drive.google.com/file/d/1ZNGLhmfdqY36UrXIAX0rE9NFj8UIudC7/view?usp=drive_link)
+- [Model Training/Evaluation Report](https://drive.google.com/file/d/1zVLRDMCCuSYrpay0qZtG174hxutYM2_t/view?usp=drive_link)
+- [Fairness Evaluation Report](https://drive.google.com/file/d/10EFrUYcJHWSgo9xcZPHDSOYRmdQA4Rv6/view?usp=drive_link)
+- [Scientific Project Documentation](https://drive.google.com/file/d/1Qz6plyKqsCT86Wn9MZUbpqfPwQhx31Xa/view?usp=drive_link)
+- [Melanoma Research Notes Google Doc](https://docs.google.com/document/d/1_mQQjcutrXkw18UKucWWEUUEAg2Rw28msqj-p5odbdc/edit?tab=t.68hk453z6a22)
+- [Trello Kanban Board](https://trello.com/b/39Ipnzj6/melanoma-lumends2025)
