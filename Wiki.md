@@ -1,4 +1,3 @@
-# Wiki
 - [Repository Documentation](https://github.com/pipstur/MunjeLumenDS2025/tree/main/readme)
 - [Technical Documentation](https://drive.google.com/file/d/1THLygxY3pfcgHndu_nCEfe004DED1pjN/view?usp=drive_link)
 - [Methodology Documentation](https://drive.google.com/file/d/1P-2doVE-VJ5VJq5jeQesT0AZEh7pHxWD/view?usp=drive_link)
